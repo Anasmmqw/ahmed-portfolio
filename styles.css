@@ -43,7 +43,7 @@ a:hover { color: var(--accent-dark); }
 
 .skip {
   position: absolute;
-  left: -9999px;
+  inset-inline-start: -9999px;
   top: 0;
   background: var(--accent);
   color: #fff;
@@ -88,7 +88,7 @@ a:hover { color: var(--accent-dark); }
 .nav {
   display: flex;
   gap: 22px;
-  margin-left: auto;
+  margin-inline-start: auto;
   overflow-x: auto;
   scrollbar-width: none;
 }
@@ -143,7 +143,23 @@ a:hover { color: var(--accent-dark); }
 
 /* Hero */
 
-.hero { padding: 96px 0 72px; }
+.hero { padding: 88px 0 72px; }
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 330px);
+  gap: 56px;
+  align-items: center;
+}
+
+.hero-photo { justify-self: end; }
+
+.hero-photo img {
+  width: 100%;
+  max-width: 330px;
+  height: auto;
+  display: block;
+}
 
 .eyebrow {
   margin: 0 0 18px;
@@ -194,11 +210,11 @@ a:hover { color: var(--accent-dark); }
   font-size: 0.9rem;
   color: var(--muted);
 }
-.hero-facts li { position: relative; padding-left: 16px; }
+.hero-facts li { position: relative; padding-inline-start: 16px; }
 .hero-facts li::before {
   content: "";
   position: absolute;
-  left: 0;
+  inset-inline-start: 0;
   top: 0.62em;
   width: 6px;
   height: 6px;
@@ -272,13 +288,13 @@ a:hover { color: var(--accent-dark); }
 }
 .bullets li {
   position: relative;
-  padding-left: 22px;
+  padding-inline-start: 22px;
   color: #2c373d;
 }
 .bullets li::before {
   content: "";
   position: absolute;
-  left: 2px;
+  inset-inline-start: 2px;
   top: 0.66em;
   width: 7px;
   height: 7px;
@@ -353,6 +369,13 @@ a:hover { color: var(--accent-dark); }
   border: 2px solid currentColor;
   border-bottom: 0;
   border-radius: 4px 4px 0 0;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .photo-label {
@@ -468,6 +491,12 @@ a:hover { color: var(--accent-dark); }
   font-size: 0.88rem;
 }
 .site-footer p { margin: 0; }
+.site-footer .credits {
+  margin-top: 10px;
+  font-size: 0.78rem;
+  color: #7b878c;
+  max-width: 60ch;
+}
 
 /* Modal */
 
@@ -509,7 +538,7 @@ a:hover { color: var(--accent-dark); }
 .modal-close {
   position: absolute;
   top: 14px;
-  right: 14px;
+  inset-inline-end: 14px;
   width: 40px;
   height: 40px;
   border-radius: 50%;
@@ -548,12 +577,12 @@ a:hover { color: var(--accent-dark); }
     padding-top: 10px;
     gap: 0;
   }
-  .brand { margin-right: auto; padding-bottom: 10px; }
+  .brand { margin-inline-end: auto; padding-bottom: 10px; min-width: 0; }
   .header-cta { display: inline-flex; margin-bottom: 10px; }
   .nav {
     order: 3;
     width: 100%;
-    margin-left: 0;
+    margin-inline: 0;
     gap: 20px;
     padding: 0 0 10px;
   }
@@ -571,4 +600,62 @@ a:hover { color: var(--accent-dark); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .btn, .project-card { transition: none; }
+}
+
+/* Language switch */
+
+.lang-switch {
+  flex: none;
+  border: 1px solid #cfc8bd;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  line-height: 1.2;
+}
+.lang-switch:hover { border-color: var(--ink); background: #fff; }
+
+.contact-cv { margin: 20px 0 0; }
+
+/* Arabic type and direction */
+
+html[lang="ar"] body {
+  font-family: "Noto Kufi Arabic", "Segoe UI", "Geeza Pro", Tahoma, sans-serif;
+  font-size: 15.5px;
+  line-height: 1.95;
+}
+
+html[lang="ar"] h1 {
+  font-size: clamp(1.75rem, 4.2vw, 2.9rem);
+  line-height: 1.35;
+  letter-spacing: 0;
+}
+
+html[lang="ar"] .role,
+html[lang="ar"] .section h2,
+html[lang="ar"] .brand { letter-spacing: 0; }
+
+html[lang="ar"] .eyebrow,
+html[lang="ar"] .num { letter-spacing: 0.02em; }
+
+[dir="rtl"] .arrow { display: inline-block; transform: scaleX(-1); }
+[dir="rtl"] .nav a { letter-spacing: 0; }
+
+/* Photo and hero on smaller screens */
+
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 26px; }
+  .hero-photo { order: -1; justify-self: start; }
+  .hero-photo img { max-width: 210px; }
+}
+
+@media (max-width: 620px) {
+  .header-cta { display: none; }
+  .lang-switch { margin-bottom: 10px; padding: 7px 12px; }
+  .hero-photo img { max-width: 170px; }
+  .hero { padding: 48px 0 44px; }
 }
