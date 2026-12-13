@@ -1,54 +1,75 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ahmed Mohamed Gamal El-Dien — Surveyor, Giza</title>
 <meta name="description" content="Portfolio of Ahmed Mohamed Gamal El-Dien, surveyor in Giza, Egypt. Land surveying, site measurements, GIS and mapping.">
 <link rel="stylesheet" href="styles.css">
+<script>
+  // Apply the saved language before first paint so nothing flashes.
+  (function () {
+    try {
+      var saved = localStorage.getItem('portfolio-lang');
+      if (saved === 'ar') {
+        document.documentElement.lang = 'ar';
+        document.documentElement.dir = 'rtl';
+      }
+    } catch (e) {}
+  })();
+</script>
 </head>
 <body id="top">
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main" data-i18n="ui.skip">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="#top">Ahmed Gamal&nbsp;El-Dien</a>
+    <a class="brand" href="#top" data-i18n="brand">Ahmed Gamal&nbsp;El-Dien</a>
     <nav class="nav" aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#experience" data-i18n="nav.experience">Experience</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#education" data-i18n="nav.education">Education</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
-    <a class="btn btn-wa btn-sm header-cta" href="https://wa.me/201009463715">WhatsApp</a>
+    <a class="btn btn-wa btn-sm header-cta" href="https://wa.me/201009463715" data-i18n="nav.whatsapp">WhatsApp</a>
+    <button class="lang-switch" type="button" id="lang-switch" aria-label="Switch language">العربية</button>
   </div>
 </header>
 
 <main id="main">
 
   <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow">Giza, Egypt</p>
-      <h1>Ahmed Mohamed<br>Gamal El-Dien</h1>
-      <p class="role">Surveyor</p>
-      <p class="pitch">Land surveyor turning field measurements into accurate site layouts and maps.</p>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+      <p class="eyebrow" data-i18n="hero.location">Giza, Egypt</p>
+      <h1 data-i18n-html="hero.name">Ahmed Mohamed<br>Gamal El-Dien</h1>
+      <p class="role" data-i18n="hero.role">Surveyor</p>
+      <p class="pitch" data-i18n="hero.pitch">Land surveyor turning field measurements into accurate site layouts and maps.</p>
       <div class="hero-actions">
-        <a class="btn btn-wa" href="https://wa.me/201009463715">WhatsApp me</a>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/ahmed-gamal-40a781403/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-wa" href="https://wa.me/201009463715" data-i18n="hero.whatsapp">WhatsApp me</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/ahmed-gamal-40a781403/" target="_blank" rel="noopener" data-i18n="hero.linkedin">LinkedIn</a>
+        <a class="btn btn-ghost btn-cv" href="3-ahmed-cv.pdf" download="Ahmed-Mohamed-Gamal-El-Dien-CV.pdf" data-i18n="ui.downloadCv">Download CV (PDF)</a>
       </div>
       <ul class="hero-facts">
-        <li>Total Station &amp; Auto Level</li>
-        <li>ArcGIS &amp; Civil 3D</li>
-        <li>B.A. Geomatics &amp; GIS, Helwan 2025</li>
+        <li data-i18n="hero.fact1">Total Station &amp; Auto Level</li>
+        <li data-i18n="hero.fact2">ArcGIS &amp; Civil 3D</li>
+        <li data-i18n="hero.fact3">B.A. Geomatics &amp; GIS, Helwan 2025</li>
       </ul>
+      </div>
+      <div class="hero-photo">
+        <img src="4-ahmed-portrait.webp" width="600" height="1018"
+             alt="Ahmed Mohamed Gamal El-Dien" data-i18n-attr="alt:hero.photoAlt"
+             decoding="async">
+      </div>
     </div>
   </section>
 
   <section class="section" id="about">
     <div class="wrap">
-      <h2><span class="num">01</span>About</h2>
-      <p class="lede">
+      <h2><span class="num">01</span><span data-i18n="about.heading">About</span></h2>
+      <p class="lede" data-i18n="about.body">
         Surveyor with a B.A. in Geomatics and Geographic Information Systems from Helwan University (2025)
         and a year of site experience on the Mena House Palace hotel project in Giza, covering landscape,
         construction and finishing works. Works with Total Station and Auto Level, and uses AutoCAD, ArcGIS
@@ -59,21 +80,21 @@
 
   <section class="section" id="experience">
     <div class="wrap">
-      <h2><span class="num">02</span>Site experience</h2>
+      <h2><span class="num">02</span><span data-i18n="exp.heading">Site experience</span></h2>
       <article class="card role-card">
         <div class="role-head">
           <div>
-            <h3>Site work — Square firm Engineering Projects</h3>
-            <p class="muted">Mena House Palace Project, Giza, Egypt</p>
+            <h3 data-i18n="exp.title">Site work — Square firm Engineering Projects</h3>
+            <p class="muted" data-i18n="exp.place">Mena House Palace Project, Giza, Egypt</p>
           </div>
-          <p class="dates">Dec 2025 – Present</p>
+          <p class="dates" data-i18n="exp.dates">Dec 2025 – Present</p>
         </div>
         <ul class="bullets">
-          <li>Conducted land surveying and site measurements for landscape, construction and finishing works, including swimming pools, walkways, roads, planting areas and hotel finishing works.</li>
-          <li>Worked with Total Station and Auto Level instruments (Sokkia and Topcon).</li>
-          <li>Assisted in preparing survey data and site layouts.</li>
-          <li>Identified and resolved on-site survey issues as they arose.</li>
-          <li>Ensured accuracy in field measurements and project execution.</li>
+          <li data-i18n="exp.b1">Conducted land surveying and site measurements for landscape, construction and finishing works, including swimming pools, walkways, roads, planting areas and hotel finishing works.</li>
+          <li data-i18n="exp.b2">Worked with Total Station and Auto Level instruments (Sokkia and Topcon).</li>
+          <li data-i18n="exp.b3">Assisted in preparing survey data and site layouts.</li>
+          <li data-i18n="exp.b4">Identified and resolved on-site survey issues as they arose.</li>
+          <li data-i18n="exp.b5">Ensured accuracy in field measurements and project execution.</li>
         </ul>
       </article>
     </div>
@@ -81,37 +102,39 @@
 
   <section class="section" id="projects">
     <div class="wrap">
-      <h2><span class="num">03</span>Projects</h2>
-      <p class="section-note">Select a project to read more.</p>
+      <h2><span class="num">03</span><span data-i18n="proj.heading">Projects</span></h2>
+      <p class="section-note" data-i18n="proj.note">Select a project to read more.</p>
       <div class="project-grid">
 
         <!-- To use a real photo: replace the <div class="photo"> below with
              <img src="new-valley.jpg" alt="Sand dune survey in the New Valley"> and keep the class on a wrapper. -->
-        <button class="project-card" type="button" data-project="newvalley" aria-haspopup="dialog">
-          <div class="photo" role="img" aria-label="Placeholder for a project photo: Surveying Project, New Valley">
-            <span class="photo-icon" aria-hidden="true"></span>
-            <span class="photo-label">Project photo</span>
+        <button class="project-card" type="button" data-project="newvalley" aria-haspopup="dialog"
+                data-img="5-total-station.webp" data-img-alt="Total station set up on site">
+          <div class="photo">
+            <img src="5-total-station.webp" width="1280" height="800" decoding="async"
+                 alt="Total station set up on site" data-i18n-attr="alt:proj.p1.alt">
           </div>
           <div class="project-body">
-            <h3>Surveying Project — New Valley</h3>
-            <p class="muted">Team Leader</p>
-            <p class="project-line">Field surveying for mapping sand dunes using Total Station, GPS and GIS.</p>
-            <span class="project-more">Read more<span aria-hidden="true"> →</span></span>
+            <h3 data-i18n="proj.p1.title">Surveying Project — New Valley</h3>
+            <p class="muted" data-i18n="proj.p1.role">Team Leader</p>
+            <p class="project-line" data-i18n="proj.p1.line">Field surveying for mapping sand dunes using Total Station, GPS and GIS.</p>
+            <span class="project-more"><span data-i18n="ui.readMore">Read more</span><span class="arrow" aria-hidden="true"> →</span></span>
           </div>
         </button>
 
         <!-- To use a real photo: replace the <div class="photo"> below with
              <img src="sohag-atlas.jpg" alt="Cartographic atlas of Sohag Governorate"> and keep the class on a wrapper. -->
-        <button class="project-card" type="button" data-project="sohag" aria-haspopup="dialog">
-          <div class="photo" role="img" aria-label="Placeholder for a project photo: Cartographic Atlas of Sohag Governorate">
-            <span class="photo-icon" aria-hidden="true"></span>
-            <span class="photo-label">Project photo</span>
+        <button class="project-card" type="button" data-project="sohag" aria-haspopup="dialog"
+                data-img="6-helwan-campus.webp" data-img-alt="Helwan University Central Library">
+          <div class="photo">
+            <img src="6-helwan-campus.webp" width="1280" height="800" decoding="async"
+                 alt="Helwan University Central Library" data-i18n-attr="alt:proj.p2.alt">
           </div>
           <div class="project-body">
-            <h3>Cartographic Atlas of Sohag Governorate</h3>
-            <p class="muted">Graduation project · Team Leader</p>
-            <p class="project-line">A cartographic atlas of about 80 maps produced with ArcGIS and Civil 3D.</p>
-            <span class="project-more">Read more<span aria-hidden="true"> →</span></span>
+            <h3 data-i18n="proj.p2.title">Cartographic Atlas of Sohag Governorate</h3>
+            <p class="muted" data-i18n="proj.p2.role">Graduation project · Team Leader</p>
+            <p class="project-line" data-i18n="proj.p2.line">A cartographic atlas of about 80 maps produced with ArcGIS and Civil 3D.</p>
+            <span class="project-more"><span data-i18n="ui.readMore">Read more</span><span class="arrow" aria-hidden="true"> →</span></span>
           </div>
         </button>
 
@@ -121,24 +144,24 @@
 
   <section class="section" id="skills">
     <div class="wrap">
-      <h2><span class="num">04</span>Skills</h2>
+      <h2><span class="num">04</span><span data-i18n="skills.heading">Skills</span></h2>
       <div class="skill-grid">
         <div class="card">
-          <h3>Surveying</h3>
+          <h3 data-i18n="skills.g1">Surveying</h3>
           <ul class="tags">
             <li>Total Station</li><li>Auto Level</li><li>Sokkia</li><li>Topcon</li>
           </ul>
         </div>
         <div class="card">
-          <h3>GIS and mapping</h3>
+          <h3 data-i18n="skills.g2">GIS and mapping</h3>
           <ul class="tags">
             <li>ArcGIS</li><li>ArcGIS Pro</li><li>ENVI</li><li>Google Earth Pro</li>
           </ul>
         </div>
         <div class="card">
-          <h3>Drafting and office</h3>
+          <h3 data-i18n="skills.g3">Drafting and office</h3>
           <ul class="tags">
-            <li>AutoCAD</li><li>Civil 3D</li><li>Word</li><li>Excel</li><li>PowerPoint</li><li>Access</li><li>Canva</li>
+            <li>AutoCAD</li><li>Civil 3D</li><li data-i18n="skills.word">Word</li><li data-i18n="skills.excel">Excel</li><li data-i18n="skills.pp">PowerPoint</li><li data-i18n="skills.access">Access</li><li>Canva</li>
           </ul>
         </div>
       </div>
@@ -147,31 +170,31 @@
 
   <section class="section" id="education">
     <div class="wrap">
-      <h2><span class="num">05</span>Education</h2>
+      <h2><span class="num">05</span><span data-i18n="edu.heading">Education</span></h2>
       <article class="card role-card">
         <div class="role-head">
           <div>
-            <h3>B.A. in Geomatics and Geographic Information Systems (GIS)</h3>
-            <p class="muted">Faculty of Arts, Helwan University</p>
+            <h3 data-i18n="edu.degree">B.A. in Geomatics and Geographic Information Systems (GIS)</h3>
+            <p class="muted" data-i18n="edu.faculty">Faculty of Arts, Helwan University</p>
           </div>
-          <p class="dates">Oct 2021 – Jun 2025</p>
+          <p class="dates" data-i18n="edu.dates">Oct 2021 – Jun 2025</p>
         </div>
-        <p class="gpa">GPA 3.4 / 4</p>
+        <p class="gpa" data-i18n="edu.gpa">GPA 3.4 / 4</p>
       </article>
     </div>
   </section>
 
   <section class="section" id="courses">
     <div class="wrap">
-      <h2><span class="num">06</span>Courses and training</h2>
+      <h2><span class="num">06</span><span data-i18n="courses.heading">Courses and training</span></h2>
       <ul class="course-list">
         <li>
-          <h3>GIS and Remote Sensing Applications in Climate and Agriculture</h3>
-          <p class="muted">Workshop · Climate Change Information Center, Agricultural Research Center (ARC), with Geomatics Professional Company · Aug 2024</p>
+          <h3 data-i18n="courses.c1.title">GIS and Remote Sensing Applications in Climate and Agriculture</h3>
+          <p class="muted" data-i18n="courses.c1.meta">Workshop · Climate Change Information Center, Agricultural Research Center (ARC), with Geomatics Professional Company · Aug 2024</p>
         </li>
         <li>
-          <h3>15-hour online Training Certificate in Geographic Information Systems (GIS)</h3>
-          <p class="muted">National Authority for Remote Sensing and Space Sciences (NARSS) · Sep 2024</p>
+          <h3 data-i18n="courses.c2.title">15-hour online Training Certificate in Geographic Information Systems (GIS)</h3>
+          <p class="muted" data-i18n="courses.c2.meta">National Authority for Remote Sensing and Space Sciences (NARSS) · Sep 2024</p>
         </li>
       </ul>
     </div>
@@ -179,26 +202,29 @@
 
   <section class="section" id="languages">
     <div class="wrap">
-      <h2><span class="num">07</span>Languages</h2>
+      <h2><span class="num">07</span><span data-i18n="lang.heading">Languages</span></h2>
       <ul class="lang-list">
-        <li><strong>Arabic</strong><span>Native</span></li>
-        <li><strong>English</strong><span>B1 (Intermediate)</span></li>
+        <li><strong data-i18n="lang.arabic">Arabic</strong><span data-i18n="lang.native">Native</span></li>
+        <li><strong data-i18n="lang.english">English</strong><span data-i18n="lang.level">B1 (Intermediate)</span></li>
       </ul>
     </div>
   </section>
 
   <section class="section contact" id="contact">
     <div class="wrap">
-      <h2><span class="num">08</span>Contact</h2>
-      <p class="contact-lede">Based in Giza, Egypt. The quickest way to reach me is WhatsApp.</p>
+      <h2><span class="num">08</span><span data-i18n="contact.heading">Contact</span></h2>
+      <p class="contact-lede" data-i18n="contact.lede">Based in Giza, Egypt. The quickest way to reach me is WhatsApp.</p>
       <a class="btn btn-wa btn-lg" href="https://wa.me/201009463715">
-        <span>Message me on WhatsApp</span>
-        <span class="btn-sub">+20 100 946 3715</span>
+        <span data-i18n="contact.cta">Message me on WhatsApp</span>
+        <span class="btn-sub" dir="ltr">+20 100 946 3715</span>
       </a>
+      <p class="contact-cv">
+        <a class="btn btn-ghost btn-cv" href="3-ahmed-cv.pdf" download="Ahmed-Mohamed-Gamal-El-Dien-CV.pdf" data-i18n="ui.downloadCv">Download CV (PDF)</a>
+      </p>
       <ul class="contact-list">
-        <li><span class="label">Email</span><a href="mailto:ahmedmogamaleldein@gmail.com">ahmedmogamaleldein@gmail.com</a></li>
-        <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/ahmed-gamal-40a781403/" target="_blank" rel="noopener">linkedin.com/in/ahmed-gamal-40a781403</a></li>
-        <li><span class="label">Location</span><span>Giza, Egypt</span></li>
+        <li><span class="label" data-i18n="contact.emailLabel">Email</span><a href="mailto:ahmedmogamaleldein@gmail.com">ahmedmogamaleldein@gmail.com</a></li>
+        <li><span class="label" data-i18n="contact.linkedinLabel">LinkedIn</span><a href="https://www.linkedin.com/in/ahmed-gamal-40a781403/" target="_blank" rel="noopener">linkedin.com/in/ahmed-gamal-40a781403</a></li>
+        <li><span class="label" data-i18n="contact.locationLabel">Location</span><span data-i18n="contact.location">Giza, Egypt</span></li>
       </ul>
     </div>
   </section>
@@ -207,17 +233,17 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>Ahmed Mohamed Gamal El-Dien · Surveyor · Giza, Egypt</p>
+    <p data-i18n="footer.line">Ahmed Mohamed Gamal El-Dien · Surveyor · Giza, Egypt</p>
+    <p class="credits" data-i18n="footer.credits">Photos: Helwan University Central Library by Hamed.ragab.shoma (CC0); total station by Syced (CC0). Both from Wikimedia Commons.</p>
   </div>
 </footer>
 
 <div class="modal" id="project-modal" hidden>
   <div class="modal-backdrop" data-close></div>
   <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <button class="modal-close" type="button" data-close aria-label="Close">×</button>
-    <div class="photo modal-photo" role="img" aria-label="Placeholder for a project photo">
-      <span class="photo-icon" aria-hidden="true"></span>
-      <span class="photo-label">Project photo</span>
+    <button class="modal-close" type="button" data-close aria-label="Close" data-i18n-attr="aria-label:ui.close">×</button>
+    <div class="photo modal-photo">
+      <img id="modal-img" src="5-total-station.webp" alt="" width="1280" height="800">
     </div>
     <p class="eyebrow" id="modal-role"></p>
     <h3 id="modal-title"></h3>
@@ -226,66 +252,234 @@
 </div>
 
 <script>
-  const projects = {
-    newvalley: {
-      title: "Surveying Project — New Valley",
-      role: "Team Leader",
-      points: [
-        "Conducted field surveying for mapping sand dunes using Total Station, GPS and GIS.",
-        "Guided the team to complete the project with a high score (A+)."
-      ]
-    },
-    sohag: {
-      title: "Cartographic Atlas of Sohag Governorate",
-      role: "Graduation project · Team Leader",
-      points: [
-        "Led a team of students to design and produce a cartographic atlas of about 80 maps using ArcGIS and Civil 3D.",
-        "Contributed to achieving a high distinction grade (A+)."
-      ]
+  var I18N = {
+    ar: {
+      "ui.skip": "تخطَّ إلى المحتوى",
+      "brand": "أحمد جمال الدين",
+      "nav.about": "عني",
+      "nav.experience": "الخبرة",
+      "nav.projects": "المشاريع",
+      "nav.skills": "المهارات",
+      "nav.education": "التعليم",
+      "nav.contact": "تواصل",
+      "nav.whatsapp": "واتساب",
+      "hero.location": "الجيزة، مصر",
+      "hero.name": "أحمد محمد<br>جمال الدين",
+      "hero.role": "مساح",
+      "hero.pitch": "مساح أراضي يحوّل القياسات الميدانية إلى تخطيطات وخرائط دقيقة للموقع.",
+      "hero.whatsapp": "راسلني على واتساب",
+      "hero.linkedin": "لينكد إن",
+      "hero.fact1": "Total Station و Auto Level",
+      "hero.fact2": "ArcGIS و Civil 3D",
+      "hero.fact3": "بكالوريوس الجيوماتكس ونظم المعلومات الجغرافية، حلوان 2025",
+      "hero.photoAlt": "أحمد محمد جمال الدين",
+      "proj.p1.alt": "جهاز Total Station مثبّت في الموقع",
+      "proj.p2.alt": "المكتبة المركزية بجامعة حلوان",
+      "footer.credits": "الصور: المكتبة المركزية بجامعة حلوان، تصوير Hamed.ragab.shoma (CC0)؛ وجهاز Total Station، تصوير Syced (CC0). كلتاهما من ويكيميديا كومنز.",
+      "ui.downloadCv": "تحميل السيرة الذاتية (PDF)",
+      "ui.readMore": "اقرأ المزيد",
+      "ui.photoLabel": "صورة المشروع",
+      "ui.photoAlt": "مساحة مخصصة لصورة المشروع",
+      "ui.close": "إغلاق",
+      "about.heading": "عني",
+      "about.body": "مساح حاصل على بكالوريوس في الجيوماتكس ونظم المعلومات الجغرافية من جامعة حلوان (2025)، ولديه عام من الخبرة الميدانية في مشروع فندق قصر مينا هاوس بالجيزة، شمل أعمال تنسيق المواقع والإنشاءات والتشطيبات. يعمل بجهازي Total Station و Auto Level، ويستخدم AutoCAD و ArcGIS و Civil 3D لإعداد ومعالجة بيانات المساحة والخرائط.",
+      "exp.heading": "الخبرة الميدانية",
+      "exp.title": "عمل ميداني — شركة Square firm Engineering Projects",
+      "exp.place": "مشروع فندق قصر مينا هاوس، الجيزة، مصر",
+      "exp.dates": "ديسمبر 2025 – حتى الآن",
+      "exp.b1": "نفّذ أعمال المساحة والقياسات الميدانية لأعمال تنسيق المواقع والإنشاءات والتشطيبات، بما فيها حمامات السباحة والممشى والطرق ومناطق الزراعة وأعمال تشطيب الفندق.",
+      "exp.b2": "عمل بجهازي Total Station و Auto Level (Sokkia و Topcon).",
+      "exp.b3": "ساعد في إعداد بيانات المساحة وتخطيطات الموقع.",
+      "exp.b4": "حدّد مشكلات المساحة في الموقع وحلّها عند ظهورها.",
+      "exp.b5": "حرص على دقة القياسات الميدانية وتنفيذ المشروع.",
+      "proj.heading": "المشاريع",
+      "proj.note": "اختر مشروعًا لقراءة المزيد.",
+      "proj.p1.title": "مشروع مساحة — الوادي الجديد",
+      "proj.p1.role": "قائد فريق",
+      "proj.p1.line": "مساحة ميدانية لرسم خرائط الكثبان الرملية باستخدام Total Station و GPS ونظم المعلومات الجغرافية.",
+      "proj.p2.title": "مشروع التخرج — أطلس خرائط محافظة سوهاج",
+      "proj.p2.role": "مشروع تخرج · قائد فريق",
+      "proj.p2.line": "أطلس خرائطي من نحو 80 خريطة أُنتج باستخدام ArcGIS و Civil 3D.",
+      "skills.heading": "المهارات",
+      "skills.g1": "المساحة",
+      "skills.g2": "نظم المعلومات الجغرافية والخرائط",
+      "skills.g3": "الرسم الهندسي والمكتبي",
+      "skills.word": "Word",
+      "skills.excel": "Excel",
+      "skills.pp": "PowerPoint",
+      "skills.access": "Access",
+      "edu.heading": "التعليم",
+      "edu.degree": "بكالوريوس في الجيوماتكس ونظم المعلومات الجغرافية (GIS)",
+      "edu.faculty": "كلية الآداب، جامعة حلوان",
+      "edu.dates": "أكتوبر 2021 – يونيو 2025",
+      "edu.gpa": "المعدل التراكمي 3.4 / 4",
+      "courses.heading": "الدورات والتدريب",
+      "courses.c1.title": "تطبيقات نظم المعلومات الجغرافية والاستشعار عن بُعد في المناخ والزراعة",
+      "courses.c1.meta": "ورشة عمل · مركز معلومات تغيّر المناخ، مركز البحوث الزراعية (ARC)، بالتعاون مع شركة Geomatics Professional · أغسطس 2024",
+      "courses.c2.title": "شهادة تدريب أونلاين لمدة 15 ساعة في نظم المعلومات الجغرافية (GIS)",
+      "courses.c2.meta": "الهيئة القومية للاستشعار من بُعد وعلوم الفضاء (NARSS) · سبتمبر 2024",
+      "lang.heading": "اللغات",
+      "lang.arabic": "العربية",
+      "lang.native": "اللغة الأم",
+      "lang.english": "الإنجليزية",
+      "lang.level": "B1 (متوسط)",
+      "contact.heading": "تواصل",
+      "contact.lede": "مقيم في الجيزة، مصر. أسرع طريقة للتواصل هي واتساب.",
+      "contact.cta": "راسلني على واتساب",
+      "contact.emailLabel": "البريد الإلكتروني",
+      "contact.linkedinLabel": "لينكد إن",
+      "contact.locationLabel": "الموقع",
+      "contact.location": "الجيزة، مصر",
+      "footer.line": "أحمد محمد جمال الدين · مساح · الجيزة، مصر",
+      "doc.title": "أحمد محمد جمال الدين — مساح، الجيزة",
+      "modal.newvalley.title": "مشروع مساحة — الوادي الجديد",
+      "modal.newvalley.role": "قائد فريق",
+      "modal.newvalley.p1": "نفّذ مساحة ميدانية لرسم خرائط الكثبان الرملية باستخدام Total Station و GPS ونظم المعلومات الجغرافية.",
+      "modal.newvalley.p2": "قاد الفريق لإنجاز المشروع بدرجة عالية (A+).",
+      "modal.sohag.title": "مشروع التخرج — أطلس خرائط محافظة سوهاج",
+      "modal.sohag.role": "مشروع تخرج · قائد فريق",
+      "modal.sohag.p1": "قاد فريقًا من الطلاب لتصميم وإنتاج أطلس خرائطي من نحو 80 خريطة باستخدام ArcGIS و Civil 3D.",
+      "modal.sohag.p2": "ساهم في الحصول على تقدير امتياز (A+)."
     }
   };
 
-  const modal = document.getElementById("project-modal");
-  const titleEl = document.getElementById("modal-title");
-  const roleEl = document.getElementById("modal-role");
-  const pointsEl = document.getElementById("modal-points");
-  let lastFocus = null;
+  var en = {};
+  var nodes = document.querySelectorAll('[data-i18n]');
+  nodes.forEach(function (el) { en[el.getAttribute('data-i18n')] = el.textContent; });
+  var htmlNodes = document.querySelectorAll('[data-i18n-html]');
+  htmlNodes.forEach(function (el) { en[el.getAttribute('data-i18n-html')] = el.innerHTML; });
+  var attrNodes = document.querySelectorAll('[data-i18n-attr]');
+  attrNodes.forEach(function (el) {
+    el.getAttribute('data-i18n-attr').split(',').forEach(function (pair) {
+      var bits = pair.split(':');
+      en[bits[1]] = el.getAttribute(bits[0]);
+    });
+  });
+  en['doc.title'] = document.title;
+
+  var MODAL = {
+    en: {
+      newvalley: {
+        title: en['proj.p1.title'], role: en['proj.p1.role'],
+        points: [
+          "Conducted field surveying for mapping sand dunes using Total Station, GPS and GIS.",
+          "Guided the team to complete the project with a high score (A+)."
+        ]
+      },
+      sohag: {
+        title: en['proj.p2.title'], role: en['proj.p2.role'],
+        points: [
+          "Led a team of students to design and produce a cartographic atlas of about 80 maps using ArcGIS and Civil 3D.",
+          "Contributed to achieving a high distinction grade (A+)."
+        ]
+      }
+    },
+    ar: {
+      newvalley: {
+        title: I18N.ar['modal.newvalley.title'], role: I18N.ar['modal.newvalley.role'],
+        points: [I18N.ar['modal.newvalley.p1'], I18N.ar['modal.newvalley.p2']]
+      },
+      sohag: {
+        title: I18N.ar['modal.sohag.title'], role: I18N.ar['modal.sohag.role'],
+        points: [I18N.ar['modal.sohag.p1'], I18N.ar['modal.sohag.p2']]
+      }
+    }
+  };
+
+  function bidiFix(str) {
+    if (typeof str !== 'string') return str;
+    return str
+      .replace(/[A-Za-z][A-Za-z0-9]*(?:[ .&+\/-][A-Za-z0-9]+)*/g, function (run) {
+        return '\u2066' + run.replace(/ /g, '\u00A0') + '\u2069';
+      })
+      .replace(/\u2069\s+و\s+\u2066/g, '\u2069\u00A0و\u00A0\u2066');
+  }
+
+  function applyLang(lang) {
+    var dict = lang === 'ar' ? I18N.ar : en;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.title = dict['doc.title'] || en['doc.title'];
+
+    nodes.forEach(function (el) {
+      var key = el.getAttribute('data-i18n');
+      var value = dict[key];
+      if (value !== undefined) el.textContent = bidiFix(value);
+    });
+    htmlNodes.forEach(function (el) {
+      var key = el.getAttribute('data-i18n-html');
+      var value = dict[key];
+      if (value !== undefined) el.innerHTML = value;
+    });
+    attrNodes.forEach(function (el) {
+      el.getAttribute('data-i18n-attr').split(',').forEach(function (pair) {
+        var bits = pair.split(':');
+        var value = dict[bits[1]];
+        if (value !== undefined) el.setAttribute(bits[0], value);
+      });
+    });
+
+    var btn = document.getElementById('lang-switch');
+    btn.textContent = lang === 'ar' ? 'English' : 'العربية';
+    btn.setAttribute('aria-label', lang === 'ar' ? 'Switch to English' : 'التبديل إلى العربية');
+
+    try { localStorage.setItem('portfolio-lang', lang); } catch (e) {}
+  }
+
+  var currentLang = document.documentElement.lang === 'ar' ? 'ar' : 'en';
+
+  document.getElementById('lang-switch').addEventListener('click', function () {
+    currentLang = currentLang === 'ar' ? 'en' : 'ar';
+    applyLang(currentLang);
+  });
+
+  if (currentLang === 'ar') applyLang('ar');
+
+  // Project detail panel
+  var modal = document.getElementById('project-modal');
+  var titleEl = document.getElementById('modal-title');
+  var roleEl = document.getElementById('modal-role');
+  var pointsEl = document.getElementById('modal-points');
+  var lastFocus = null;
 
   function openModal(key, trigger) {
-    const data = projects[key];
+    var data = (MODAL[currentLang] || MODAL.en)[key];
     if (!data) return;
     lastFocus = trigger;
-    titleEl.textContent = data.title;
-    roleEl.textContent = data.role;
-    pointsEl.innerHTML = "";
+    var img = document.getElementById('modal-img');
+    if (img && trigger && trigger.dataset.img) {
+      img.src = trigger.dataset.img;
+      var dict = currentLang === 'ar' ? I18N.ar : en;
+      var altKey = trigger.dataset.project === 'newvalley' ? 'proj.p1.alt' : 'proj.p2.alt';
+      img.alt = dict[altKey] || trigger.dataset.imgAlt || '';
+    }
+    titleEl.textContent = bidiFix(data.title);
+    roleEl.textContent = bidiFix(data.role);
+    pointsEl.innerHTML = '';
     data.points.forEach(function (p) {
-      const li = document.createElement("li");
-      li.textContent = p;
+      var li = document.createElement('li');
+      li.textContent = bidiFix(p);
       pointsEl.appendChild(li);
     });
     modal.hidden = false;
-    document.body.classList.add("no-scroll");
-    modal.querySelector(".modal-close").focus();
+    document.body.classList.add('no-scroll');
+    modal.querySelector('.modal-close').focus();
   }
 
   function closeModal() {
     modal.hidden = true;
-    document.body.classList.remove("no-scroll");
+    document.body.classList.remove('no-scroll');
     if (lastFocus) lastFocus.focus();
   }
 
-  document.querySelectorAll("[data-project]").forEach(function (card) {
-    card.addEventListener("click", function () {
-      openModal(card.dataset.project, card);
-    });
+  document.querySelectorAll('[data-project]').forEach(function (card) {
+    card.addEventListener('click', function () { openModal(card.dataset.project, card); });
   });
-
-  modal.querySelectorAll("[data-close]").forEach(function (el) {
-    el.addEventListener("click", closeModal);
+  modal.querySelectorAll('[data-close]').forEach(function (el) {
+    el.addEventListener('click', closeModal);
   });
-
-  document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && !modal.hidden) closeModal();
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !modal.hidden) closeModal();
   });
 </script>
 </body>
